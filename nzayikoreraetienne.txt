@@ -1,0 +1,8 @@
+Etienne Nzayikorera is a dedicated learner in Level 3 Software Development (L3 SWD). He is passionate about building web applications and continuously expanding his knowledge in programming.
+
+Skills:
+- Proficient in HTML, CSS, and JavaScript
+- Experience with Vue.js framework
+- Basic knowledge of version control with Git
+- Familiar with responsive web design and UI/UX principles
+- Eager to learn new technologies and frameworks
